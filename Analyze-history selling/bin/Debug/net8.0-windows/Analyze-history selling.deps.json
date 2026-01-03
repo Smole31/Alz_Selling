@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Analyze-history selling/1.0.0": {
+        "runtime": {
+          "Analyze-history selling.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Analyze-history selling/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

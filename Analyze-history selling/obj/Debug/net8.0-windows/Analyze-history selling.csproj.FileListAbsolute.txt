@@ -1,0 +1,14 @@
+C:\Users\Smole\Pictures\Projects\Analyze-history selling\bin\Debug\net8.0-windows\Analyze-history selling.exe
+C:\Users\Smole\Pictures\Projects\Analyze-history selling\bin\Debug\net8.0-windows\Analyze-history selling.deps.json
+C:\Users\Smole\Pictures\Projects\Analyze-history selling\bin\Debug\net8.0-windows\Analyze-history selling.runtimeconfig.json
+C:\Users\Smole\Pictures\Projects\Analyze-history selling\bin\Debug\net8.0-windows\Analyze-history selling.dll
+C:\Users\Smole\Pictures\Projects\Analyze-history selling\bin\Debug\net8.0-windows\Analyze-history selling.pdb
+C:\Users\Smole\Pictures\Projects\Analyze-history selling\obj\Debug\net8.0-windows\Analyze-history selling.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Smole\Pictures\Projects\Analyze-history selling\obj\Debug\net8.0-windows\Analyze-history selling.AssemblyInfoInputs.cache
+C:\Users\Smole\Pictures\Projects\Analyze-history selling\obj\Debug\net8.0-windows\Analyze-history selling.AssemblyInfo.cs
+C:\Users\Smole\Pictures\Projects\Analyze-history selling\obj\Debug\net8.0-windows\Analyze-history selling.csproj.CoreCompileInputs.cache
+C:\Users\Smole\Pictures\Projects\Analyze-history selling\obj\Debug\net8.0-windows\Analyze-history selling.dll
+C:\Users\Smole\Pictures\Projects\Analyze-history selling\obj\Debug\net8.0-windows\refint\Analyze-history selling.dll
+C:\Users\Smole\Pictures\Projects\Analyze-history selling\obj\Debug\net8.0-windows\Analyze-history selling.pdb
+C:\Users\Smole\Pictures\Projects\Analyze-history selling\obj\Debug\net8.0-windows\Analyze-history selling.genruntimeconfig.cache
+C:\Users\Smole\Pictures\Projects\Analyze-history selling\obj\Debug\net8.0-windows\ref\Analyze-history selling.dll
